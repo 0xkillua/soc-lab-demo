@@ -15,4 +15,4 @@ Splunk Enterprise 10.6.2.5, Zeek, nginx 1.28.3 + ModSecurity + OWASP CRS 4.7.0, 
 
 ## Note
 
-This is a demo copy of the SOC Home Lab notebook, edited for presentation: troubleshooting diary items, unproven proposals, the SPL appendix, roadmap items, and the implemented pfSense section were removed. pfSense is listed only as a future proposal. See the full lab notebook at https://0xkillua.github.io/soc-home-lab/.
+This is a demo copy of the SOC Home Lab notebook, edited for presentation: troubleshooting diary items, unproven proposals, the SPL appendix, roadmap items, and the implemented pfSense section were removed. pfSense is listed only as a future proposal.
