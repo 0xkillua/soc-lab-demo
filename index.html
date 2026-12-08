@@ -677,9 +677,8 @@ footer{color:var(--muted);font-size:.87rem;text-align:center;padding:10px 20px 4
       </article>
 
       <article class="det">
-        <h3>2) معالجة الـ False Positives — Tuning بثلاث خطوات</h3>
-        <p><b>القرار:</b> Tuning بثلاث خطوات. أولاً استثناء المصادر المشروعة (Allowlisting/Exclusions، زي استثناء <code class="inl">192.168.1.4:8000</code> في D-02). ثانياً إضافة شروط سياقية أدق (زي دمج EventCode 4104 وSysmon Event 1 مع D-04 بدل الاعتماد على كلمة <code class="inl">Invoke</code> لوحدها). ثالثاً تفعيل Throttling في الـ Alert عشان نفس المصدر ما يغرقش الفريق بتنبيهات مكررة.</p>
-        <p><b>المفاضلة:</b> رفع الـ threshold لوحده بيخبي المشكلة وبيفقد حساسية القاعدة؛ الاستثناء الموثق والشروط السياقية بيعالجوا سبب الضوضاء مع الحفاظ على التغطية.</p>
+        <h3>2) معالجة الـ False Positives — Tuning بخطوتين</h3>
+        <p><b>القرار:</b> Tuning بخطوتين. أولاً استثناء المصادر المشروعة (Allowlisting/Exclusions، زي استثناء <code class="inl">192.168.1.4:8000</code> في D-02). ثانياً إضافة شروط سياقية أدق (زي دمج EventCode 4104 وSysmon Event 1 مع D-04).</p>
       </article>
 
       <article class="det">
