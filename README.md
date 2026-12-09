@@ -1,12 +1,13 @@
 # SOC Lab Demo
 
-A clean demo version of the SOC home lab notebook, written to walk an interviewer through the lab: architecture, Splunk onboarding, the ModSecurity WAF, Zeek detections, and the proven detections with real screenshots. Notebook form — no run commands and no demo script.
+A clean demo version of the SOC home lab notebook, written to walk an interviewer through the lab: architecture, Splunk onboarding, the ModSecurity WAF, Zeek detections, the proven detections with real screenshots, and the deployed MISP threat-intelligence integration (chapter 11). Notebook form — no run commands and no demo script.
 
 ## What's inside
 
-- **Architecture** — Splunk 192.168.1.4, ubntu (nginx + ModSecurity) 192.168.1.6, Zeek 192.168.1.13, Windows 10 192.168.1.7, and the log flow between them.
+- **Architecture** — Splunk (last seen 192.168.1.4 in 2026-12-07 snapshots; its web UI on 192.168.1.7:8000 in 2026-12-09 screenshots), ubntu (nginx + ModSecurity, and MISP on the same host) 192.168.1.6, Zeek 192.168.1.13, Windows 10 192.168.1.7, and the log flow between them. Lab IPs are DHCP and change after restarts — every address is dated.
 - **Live blocks** — ModSecurity rule 949110: SQLi blocked 403 (score 8), XSS blocked 403 (score 23).
 - **Proven detections D-01–D-04** — 101,600 events in 24h; D-02 Zeek HTTP SQLi search, 207 events; D-03 failed logons, 16 events.
+- **MISP Threat Intelligence (chapter 11)** — MISP 2.5.54 deployed on ubntu, connected to Splunk through the MISP42 app (hourly MISP_IOC_Ingest, matched=3 on the test event), CIRCL OSINT feed cached, and a lookup table of 500 IOCs.
 - **Zeek health** — capture-loss monitoring with the real numbers from the lab.
 
 ## Stack
